@@ -1,7 +1,7 @@
 name: 'UK Media'
 description: 'Provides configuration for Media module and related media management'
 type: module
-core_version_requirement: ^9.5 || ^10
+core_version_requirement: ^9.5 || ^10 || ^11
 dependencies:
   - chosen_field
   - dropzonejs_eb_widget

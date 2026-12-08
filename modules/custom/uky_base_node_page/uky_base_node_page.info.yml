@@ -1,7 +1,7 @@
 name: UK Page Node
 description: 'Provides Page content type and related configuration. A paragraphs-based page'
 type: module
-core_version_requirement: ^9.5 || ^10
+core_version_requirement: ^9.5 || ^10 || ^11
 dependencies:
   - auto_entitylabel
   - entity_browser

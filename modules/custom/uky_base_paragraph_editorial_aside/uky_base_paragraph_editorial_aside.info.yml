@@ -1,7 +1,7 @@
 name: 'UK Editorial Aside Paragraph'
 description: 'Provides Editorial Aside paragraphs type and related configuration. Content with a floated aside'
 type: module
-core_version_requirement: ^9.5 || ^10
+core_version_requirement: ^9.5 || ^10 || ^11
 dependencies:
   - entity_browser_entity_form
   - field

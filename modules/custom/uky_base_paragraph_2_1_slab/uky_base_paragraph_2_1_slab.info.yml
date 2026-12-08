@@ -1,7 +1,7 @@
 name: 'UK *2:1 Slab Paragraph'
 description: 'Provides *2:1 Slab paragraphs type and related configuration. A content + aside slab'
 type: module
-core_version_requirement: ^9.5 || ^10
+core_version_requirement: ^9.5 || ^10 || ^11
 dependencies:
   - entity_browser_entity_form
   - field

@@ -1,7 +1,7 @@
 name: UK Basic Block
 description: 'Provides base configuration for a basic block.'
 type: module
-core_version_requirement: ^9.5 || ^10
+core_version_requirement: ^9.5 || ^10 || ^11
 dependencies:
   - uky_base_block_content
   - field

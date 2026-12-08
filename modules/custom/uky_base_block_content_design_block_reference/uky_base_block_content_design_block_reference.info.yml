@@ -1,7 +1,7 @@
 name: UK Design Block Reference
 description: 'Provides base configuration for a design block reference.'
 type: module
-core_version_requirement: ^9.5 || ^10
+core_version_requirement: ^9.5 || ^10 || ^11
 dependencies:
   - uky_base_block_content
   - uky_base_eck_collection_item

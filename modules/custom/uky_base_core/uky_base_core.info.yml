@@ -1,7 +1,7 @@
 name: UK Core
 description: 'Provides common modules and configuration required by other features.'
 type: module
-core_version_requirement: ^9.5 || ^10
+core_version_requirement: ^9.5 || ^10 || ^11
 dependencies:
   - block
   - block_content

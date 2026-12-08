@@ -1,7 +1,7 @@
 name: UK News Node
 description: 'Provides News content type and related configuration. News article'
 type: module
-core_version_requirement: ^9.5 || ^10
+core_version_requirement: ^9.5 || ^10 || ^11
 dependencies:
   - block
   - block_visibility_groups

@@ -1,7 +1,7 @@
 name: UK User
 description: 'Provide User related configuration.'
 type: module
-core_version_requirement: ^9.5 || ^10
+core_version_requirement: ^9.5 || ^10 || ^11
 dependencies:
   - field
   - file

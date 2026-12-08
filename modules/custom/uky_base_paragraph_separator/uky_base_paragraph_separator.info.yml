@@ -1,7 +1,7 @@
 name: UK Separator Paragraph
 description: 'Provides a separator paragraph type.'
 type: module
-core_version_requirement: ^10
+core_version_requirement: ^10 || ^11
 bundle: uky_base
 dependencies:
   - paragraphs

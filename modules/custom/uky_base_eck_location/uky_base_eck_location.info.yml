@@ -1,7 +1,7 @@
 name: 'UK ECK Location'
 description: 'Provides configuration for ECK Location entity type'
 type: module
-core_version_requirement: ^9.5 || ^10
+core_version_requirement: ^9.5 || ^10 || ^11
 dependencies:
   - uky_base_eck
 

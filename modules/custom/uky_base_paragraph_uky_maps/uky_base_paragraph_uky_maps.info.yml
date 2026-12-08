@@ -1,7 +1,7 @@
 name: UK Embederator Paragraph
 description: 'Provides an embederator paragraph type to embed maps from maps.uky.edu. '
 type: module
-core_version_requirement: ^9 || ^10
+core_version_requirement: ^9 || ^10 || ^11
 bundle: uky_base
 dependencies:
   - embederator

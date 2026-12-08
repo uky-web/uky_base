@@ -1,7 +1,7 @@
 name: UK Testimonial Paragraph
 description: 'Provides Testimonial paragraph type and related configuration. '
 type: module
-core_version_requirement: ^10
+core_version_requirement: ^10 || ^11
 dependencies:
   - entity_browser_entity_form
   - field

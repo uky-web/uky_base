@@ -1,7 +1,7 @@
 name: UK 50 50 Slab Paragraph
 description: 'Provides a 50 50 slab paragraph type.'
 type: module
-core_version_requirement: ^10
+core_version_requirement: ^10 || ^11
 bundle: uky_base
 dependencies:
   - paragraphs

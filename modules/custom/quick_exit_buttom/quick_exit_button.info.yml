@@ -2,7 +2,7 @@ name: 'UKY Quick Exit Emergency Button'
 type: module
 description: 'Provides a configurable block with a quick exit button that redirects to a user-defined external URL.'
 package: Custom
-core_version_requirement: ^10
+core_version_requirement: ^10 || ^11
 dependencies:
   - block
   - config

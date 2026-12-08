@@ -1,7 +1,7 @@
 name: 'UK Mega Menu'
 description: 'Extends UK Menu to add Mega Menu functionality'
 type: module
-core_version_requirement: ^9.5 || ^10
+core_version_requirement: ^9.5 || ^10 || ^11
 dependencies:
   - uky_base_menu
   - menu_item_extras

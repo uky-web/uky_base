@@ -1,10 +1,11 @@
 name: UK Node
 description: 'Provides base configuration for node entity implementation.'
 type: module
-core_version_requirement: ^9.5 || ^10
+core_version_requirement: ^9.5 || ^10 || ^11
 dependencies:
   - node
+  - node_storage_body_field
   - override_node_options
   - uky_base_eck_page_header
-  
+
 package: uky_base

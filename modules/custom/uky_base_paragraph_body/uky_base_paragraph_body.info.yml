@@ -1,7 +1,7 @@
 name: 'UK Body Paragraph'
 description: 'Provides Body paragraphs type and related configuration. '
 type: module
-core_version_requirement: ^9.5 || ^10
+core_version_requirement: ^9.5 || ^10 || ^11
 dependencies:
   - better_formats
   - block_content

@@ -1,7 +1,7 @@
 name: 'UK Paragraphs'
 description: 'Provides common configuration for all Paragraphs implementation.'
 type: module
-core_version_requirement: ^9.5 || ^10
+core_version_requirement: ^9.5 || ^10 || ^11
 dependencies:
   - paragraphs
   - paragraphs_type_permissions
