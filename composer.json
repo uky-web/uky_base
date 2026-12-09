@@ -5,7 +5,7 @@
   "minimum-stability": "dev",
   "prefer-stable": true,
   "license": "MIT",
-  "version": "3.17.1",
+  "version": "3.17.2",
   "authors": [
     {
       "name": "University of Kentucky Webcom",
@@ -156,8 +156,8 @@
     "npm-asset/imagesloaded": "^4.1",
     "npm-asset/underscore": "1.13.7",
     "oomphinc/composer-installers-extender": "^2.0",
-    "uky-web/ukd8": "^3.17.1",
-    "uky-web/uky_utm": "^3.17.1",
+    "uky-web/ukd8": "^3.17.2",
+    "uky-web/uky_utm": "^3.17.2",
     "drupal/backport_node_storage_body_field": "^1 || ^2"
   },
   "config": {
