@@ -5,7 +5,7 @@
   "minimum-stability": "dev",
   "prefer-stable": true,
   "license": "MIT",
-  "version": "3.17.2",
+  "version": "3.17.3",
   "authors": [
     {
       "name": "University of Kentucky Webcom",
@@ -41,7 +41,7 @@
     "drupal/admin_toolbar": "^3.0",
     "drupal/auto_entitylabel": "^3.0@beta",
     "drupal/auto_entityqueue": "^3.0",
-    "drupal/better_exposed_filters": "^7.1.0",
+    "drupal/better_exposed_filters": "^8.0.1",
     "drupal/better_formats": "1.x-dev",
     "drupal/block_visibility_groups": "^2.0.3",
     "drupal/bpmn_io": "^2.0",
@@ -54,8 +54,8 @@
     "drupal/config_update": "^2.0@alpha",
     "drupal/confirm_unpublish": "^1.0",
     "drupal/content_access": "^2.0.0",
-    "drupal/core": "^10.2.1 || ^11",
-    "drupal/core-composer-scaffold": "^10.2 || ^11",
+    "drupal/core": "~11.4.0",
+    "drupal/core-composer-scaffold": "~11.4.0",
     "drupal/ctools": "^4.1",
     "drupal/date_popup": "^2.0.0",
     "drupal/daterange_compact": "^2.1",
@@ -156,8 +156,8 @@
     "npm-asset/imagesloaded": "^4.1",
     "npm-asset/underscore": "1.13.7",
     "oomphinc/composer-installers-extender": "^2.0",
-    "uky-web/ukd8": "^3.17.2",
-    "uky-web/uky_utm": "^3.17.2",
+    "uky-web/ukd8": "^3.17.3",
+    "uky-web/uky_utm": "^3.17.3",
     "drupal/backport_node_storage_body_field": "^1 || ^2"
   },
   "config": {
