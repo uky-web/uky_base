@@ -5,7 +5,7 @@
   "minimum-stability": "dev",
   "prefer-stable": true,
   "license": "MIT",
-  "version": "3.17.5",
+  "version": "3.17.6",
   "authors": [
     {
       "name": "University of Kentucky Webcom",
@@ -156,8 +156,8 @@
     "npm-asset/imagesloaded": "^4.1",
     "npm-asset/underscore": "1.13.7",
     "oomphinc/composer-installers-extender": "^2.0",
-    "uky-web/ukd8": "^3.17.5",
-    "uky-web/uky_utm": "^3.17.5",
+    "uky-web/ukd8": "^3.17.6",
+    "uky-web/uky_utm": "^3.17.6",
     "drupal/backport_node_storage_body_field": "^1 || ^2"
   },
   "config": {
@@ -170,9 +170,6 @@
       "npm-asset"
     ],
     "patches": {
-      "drupal/linkit": {
-        "simple matcher patch": "https://www.drupal.org/files/issues/2018-06-20/fix-non-entity-path.interdiff.patch"
-      },
       "drupal/gin_login": {
         "Removes the Forgot Your Password link from the gin login screen": "web/profiles/uky_platform/uky_base/patches/gin-login-hide-forgot-password-link.patch"
       }
